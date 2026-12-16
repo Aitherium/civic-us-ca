@@ -1,8 +1,10 @@
 {
   "commit": "47a4f1a36ff92d20cd4f573143b89cf54ad58f44",
+  "content_hash": "sha256:4013ae6a48aac8cce97b5036467c4063ed0e025744c8ec2cd8a91d6109da0158",
+  "etag": "W/\"a4cad7e0cdd2555cb45dc52e7246f225\"",
   "generation": {
     "at": "2026-11-10",
-    "content_hash": "sha256:174f6dd7b5462099954daec44ec8875b1495d1143834b4629c90c5ece71f4d54",
+    "content_hash": "sha256:875e6fb32792be7208d79a164783da7d7cf4b3bcdf1baf23e7de4b7746d1723e",
     "generator": "civic_repo_gen/0.1.0",
     "source_snapshot": {
       "law": "47a4f1a36ff92d20cd4f573143b89cf54ad58f44",
@@ -10,7 +12,7 @@
       "units": ""
     }
   },
-  "http_status": 0,
+  "http_status": 200,
   "id": "source:1ff83857c549a7a2",
   "jurisdiction": "",
   "kind": "source",
@@ -32,9 +34,9 @@
       }
     ],
     "validated": {
-      "at": "2026-11-10",
-      "by": "civic_repo_gen/0.1.0",
-      "method": "generated-official"
+      "at": "2026-12-16",
+      "by": "civic-verify-bot",
+      "method": "source-fetched"
     },
     "vouches": []
   },
